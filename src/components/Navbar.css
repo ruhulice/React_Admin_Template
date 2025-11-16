@@ -1,0 +1,37 @@
+.user-dropdown {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.user-dropdown .user-name {
+  color: white; /* or any color */
+  font-weight: bold;
+}
+
+.user-dropdown .dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background-color: #fff;
+  min-width: 150px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  padding: 5px 0;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+.user-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.user-dropdown .dropdown-menu li a {
+  display: block;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.user-dropdown .dropdown-menu li a:hover {
+  background-color: #f0f0f0;
+}

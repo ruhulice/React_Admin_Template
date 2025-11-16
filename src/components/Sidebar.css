@@ -1,0 +1,45 @@
+.sidebar {
+  width: 250px;
+  background-color: #3d5771;
+  transition: all 0.3s ease;
+}
+
+/* Remove list styles */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Nav link base style */
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  color: #d1d5db;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+.sidebar .nav-link:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+/* Active link */
+.sidebar .nav-link.active {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* Icons alignment */
+.sidebar .nav-link svg {
+  font-size: 1.2rem;
+}
+
+/* .nav-link:hover {
+  background-color: #0e3d80;
+  border-radius: 5px;
+} */
